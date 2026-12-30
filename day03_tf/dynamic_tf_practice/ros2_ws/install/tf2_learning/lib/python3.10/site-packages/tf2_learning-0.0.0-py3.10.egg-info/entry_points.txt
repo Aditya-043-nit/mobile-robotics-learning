@@ -1,0 +1,3 @@
+[console_scripts]
+dynamic_broadcaster = tf2_learning.dynamic_broadcaster:main
+

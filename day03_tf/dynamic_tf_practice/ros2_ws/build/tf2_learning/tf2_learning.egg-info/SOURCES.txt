@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/tf2_learning/tf2_learning.egg-info/PKG-INFO
+../../build/tf2_learning/tf2_learning.egg-info/SOURCES.txt
+../../build/tf2_learning/tf2_learning.egg-info/dependency_links.txt
+../../build/tf2_learning/tf2_learning.egg-info/entry_points.txt
+../../build/tf2_learning/tf2_learning.egg-info/requires.txt
+../../build/tf2_learning/tf2_learning.egg-info/top_level.txt
+../../build/tf2_learning/tf2_learning.egg-info/zip-safe
+resource/tf2_learning
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+tf2_learning/__init__.py
+tf2_learning/dynamic_broadcaster.py
