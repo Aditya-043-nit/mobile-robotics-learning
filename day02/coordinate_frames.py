@@ -7,18 +7,14 @@ def rotate_point(x,y,theta):
 
 def local_to_world(x_robot, y_robot, theta,
                    x_local, y_local):
-
     x_world = x_robot + x_local*math.cos(theta) - y_local*math.sin(theta)
     y_world = y_robot + x_local*math.sin(theta) + y_local*math.cos(theta)
-
     return x_world, y_world
 
 def world_to_local(x_robot, y_robot, theta,
                    x_world, y_world):
-
     x_local = (x_world - x_robot) * math.cos(theta) + (y_world - y_robot) * math.sin(theta)
     y_local = -(x_world - x_robot) * math.sin(theta) + (y_world - y_robot) * math.cos(theta)
-
     return x_local, y_local
 
 x_robot = 2
