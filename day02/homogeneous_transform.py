@@ -2,14 +2,11 @@ import numpy as np
 import math
 
 def transformation_matrix(x, y, theta):
-
     T = [[math.cos(theta), -math.sin(theta), x], [math.sin(theta), math.cos(theta), y], [0, 0, 1]]
-
     return np.array(T, dtype=float)
 
 
 def transform_point(T, x_local, y_local):
-
     x_world, y_world,z = T @ np.transpose([x_local, y_local, 1])
     return x_world, y_world
 
