@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/go_to_goal/go_to_goal.egg-info/PKG-INFO
+writing dependency_links to ../../build/go_to_goal/go_to_goal.egg-info/dependency_links.txt
+writing entry points to ../../build/go_to_goal/go_to_goal.egg-info/entry_points.txt
+writing requirements to ../../build/go_to_goal/go_to_goal.egg-info/requires.txt
+writing top-level names to ../../build/go_to_goal/go_to_goal.egg-info/top_level.txt
+reading manifest file '../../build/go_to_goal/go_to_goal.egg-info/SOURCES.txt'
+writing manifest file '../../build/go_to_goal/go_to_goal.egg-info/SOURCES.txt'
+running build
+running build_py
+copying go_to_goal/robot_simulator_node.py -> /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/build/go_to_goal/build/lib/go_to_goal
+running install
+running install_lib
+copying /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/build/go_to_goal/build/lib/go_to_goal/robot_simulator_node.py -> /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/install/go_to_goal/lib/python3.10/site-packages/go_to_goal
+byte-compiling /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/install/go_to_goal/lib/python3.10/site-packages/go_to_goal/robot_simulator_node.py to robot_simulator_node.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/install/go_to_goal/lib/python3.10/site-packages/go_to_goal-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/go_to_goal/go_to_goal.egg-info to /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/install/go_to_goal/lib/python3.10/site-packages/go_to_goal-0.0.0-py3.10.egg-info
+running install_scripts
+Installing go_to_goal_node script to /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/install/go_to_goal/lib/go_to_goal
+Installing robot_simulator_node script to /home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/install/go_to_goal/lib/go_to_goal
+writing list of installed files to '/home/aditya/robotics_practice/python_exercises/day04_05_go_to_goal/ros2_ws/build/go_to_goal/install.log'

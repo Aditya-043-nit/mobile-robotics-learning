@@ -1,0 +1,4 @@
+[console_scripts]
+go_to_goal_node = go_to_goal.go_to_goal_node:main
+robot_simulator_node = go_to_goal.robot_simulator_node:main
+
